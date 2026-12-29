@@ -8,8 +8,8 @@ mkdir databases
 
 # Download and unzip large files
 cd ./databases
-curl -O http://iid.ophid.utoronto.ca/static/download/mouse_annotated_PPIs.txt.gz ; gunzip mouse_annotated_PPIs.txt.gz
-curl -O http://iid.ophid.utoronto.ca/static/download/human_annotated_PPIs.txt.gz ; gunzip human_annotated_PPIs.txt.gz
+curl -O https://iid.ophid.utoronto.ca/static/download/mouse_annotated_PPIs.txt.gz ; gunzip mouse_annotated_PPIs.txt.gz
+curl -O https://iid.ophid.utoronto.ca/static/download/human_annotated_PPIs.txt.gz ; gunzip human_annotated_PPIs.txt.gz
 curl -O https://www.grnpedia.org/trrust/data/trrust_rawdata.human.tsv
 curl -O https://www.grnpedia.org/trrust/data/trrust_rawdata.mouse.tsv
 curl -O https://www.informatics.jax.org/downloads/reports/HOM_MouseHumanSequence.rpt
