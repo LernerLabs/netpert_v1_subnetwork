@@ -21,3 +21,16 @@ databases/*
 
 #Projects
 projects/*
+
+#Logs of local runs
+logs/
+
+#LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+docs/derivation/*.log
